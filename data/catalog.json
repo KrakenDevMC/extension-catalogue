@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:36:08.655Z",
+  "generatedAt": "2026-11-29T22:03:24.729Z",
   "extensions": [
     {
       "id": "turbowarp:gamejolt",
@@ -2980,6 +2980,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/DNin/wake-lock.js",
       "url": "https://turbowarp.org"
+    },
+    {
+      "id": "penguinmod:AndrewGaming587/agWASM.js",
+      "name": "WebAssembly",
+      "description": "A way to interface with Javascript",
+      "creator": "AndrewGaming587",
+      "source": "PenguinMod",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/AndrewGaming587/agWASM.js",
+      "url": "https://penguinmod.com"
     },
     {
       "id": "turbowarp:CubesterYT/Webhooks",
