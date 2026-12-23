@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:58:29.050Z",
+  "generatedAt": "2026-12-23T06:57:44.483Z",
   "extensions": [
     {
       "id": "turbowarp:gamejolt",
@@ -1531,6 +1531,18 @@
       "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
+      "id": "sharkpool:extension-code/Variables-Expanded.js",
+      "name": "monitor_default-monitor_SPmonitorPlus",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Variables-Expanded.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "turbowarp:NOname-awa/more-comparisons",
       "name": "more comparisons",
       "description": "Extension de la galerie TurboWarp.",
@@ -2378,7 +2390,7 @@
     },
     {
       "id": "sharkpool:extension-code/Sound-Waves.js",
-      "name": "Sound Waves",
+      "name": "Sound-Waves",
       "description": "Extension de la collection SharkPool.",
       "creator": "SharkPool / communauté",
       "source": "SharkPool",
@@ -2919,18 +2931,6 @@
         "data"
       ],
       "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Monitors-Plus.js",
-      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
-    },
-    {
-      "id": "sharkpool:extension-code/Variables-Expanded.js",
-      "name": "Variables Expanded",
-      "description": "Extension de la collection SharkPool.",
-      "creator": "SharkPool / communauté",
-      "source": "SharkPool",
-      "tags": [
-        "data"
-      ],
-      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Variables-Expanded.js",
       "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
