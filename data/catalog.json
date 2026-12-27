@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-27T19:32:36.752Z",
+  "generatedAt": "2026-12-27T21:50:39.717Z",
   "extensions": [
+    {
+      "id": "turbowarp:gamejolt",
+      "name": "[Game Jolt API]",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "TurboWarp",
+      "source": "TurboWarp",
+      "tags": [
+        "game"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/gamejolt.js",
+      "url": "https://turbowarp.org"
+    },
     {
       "id": "penguinmod:ObviousAlexC/3DMath.js",
       "name": "3D Math",
@@ -134,6 +146,30 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/AndrewGaming587/agBuffer.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "sharkpool:extension-code/GIF-Manager.js",
+      "name": "AssertionError",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/GIF-Manager.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "turbowarp:Lily/Assets",
+      "name": "Assets",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "Lily",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/Lily/Assets.js",
+      "url": "https://turbowarp.org"
     },
     {
       "id": "penguinmod:MubiLop/authpenguin.js",
@@ -335,6 +371,18 @@
       "url": "https://turbowarp.org"
     },
     {
+      "id": "sharkpool:extension-code/Messages-Plus.js",
+      "name": "BROADCAST_OPTION",
+      "description": "Used in context",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Messages-Plus.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "turbowarp:veggiecan/browserfullscreen",
       "name": "browserfullscreen",
       "description": "Extension de la galerie TurboWarp.",
@@ -383,6 +431,30 @@
       "url": "https://turbowarp.org"
     },
     {
+      "id": "sharkpool:extension-code/Captchas.js",
+      "name": "Captchas",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Captchas.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "turbowarp:Lily/Cast",
+      "name": "Cast",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "Lily",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/Lily/Cast.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "penguinmod:Gen1x/CATS.js",
       "name": "CATS",
       "description": "Blocks related to cats.",
@@ -405,6 +477,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/Gen1x/chess-ext.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "turbowarp:clipboard",
+      "name": "clipboard",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "TurboWarp",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/clipboard.js",
+      "url": "https://turbowarp.org"
     },
     {
       "id": "turbowarp:Xeltalliv/clippingblending",
@@ -480,6 +564,30 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:Longboost/color_channels",
+      "name": "color channels",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "Longboost",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/Longboost/color_channels.js",
+      "url": "https://turbowarp.org"
+    },
+    {
+      "id": "sharkpool:extension-code/Color-Master.js",
+      "name": "Color Master",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Color-Master.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "turbowarp:TheShovel/ColorPicker",
       "name": "ColorPicker",
       "description": "Extension de la galerie TurboWarp.",
@@ -540,6 +648,18 @@
       "url": "https://turbowarp.org"
     },
     {
+      "id": "turbowarp:NexusKitten/controlcontrols",
+      "name": "controlcontrols",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "NexusKitten",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/NexusKitten/controlcontrols.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "penguinmod:NamelessCat/corsproxy.js",
       "name": "CORS Proxy",
       "description": "Accessible CORS Proxies for fetching information with PenguinMod.",
@@ -551,6 +671,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/NamelessCat/corsproxy.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "sharkpool:extension-code/Events-Plus.js",
+      "name": "COSTUME",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Events-Plus.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
       "id": "penguinmod:MrRedstonia/counterplusplus.js",
@@ -566,6 +698,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:true-fantom/couplers",
+      "name": "couplers",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "true-fantom",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/true-fantom/couplers.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "penguinmod:gaimerI17/crypto.js",
       "name": "Cryptography",
       "description": "Hash, encrypt and verify values using various algorithms. Actual security not guaranteed",
@@ -576,6 +720,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/gaimerI17/crypto.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "turbowarp:qxsck/data-analysis",
+      "name": "data analysis",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "qxsck",
+      "source": "TurboWarp",
+      "tags": [
+        "data"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/qxsck/data-analysis.js",
+      "url": "https://turbowarp.org"
     },
     {
       "id": "penguinmod:ddededodediamante/dateFormatV2.js",
@@ -590,6 +746,30 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:NishiOwO/dectalk",
+      "name": "dectalk",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "NishiOwO",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/NishiOwO/dectalk.js",
+      "url": "https://turbowarp.org"
+    },
+    {
+      "id": "turbowarp:SharkPool/Camera",
+      "name": "default",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "SharkPool",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/SharkPool/Camera.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "sharkpool:extension-code/Camera.js",
       "name": "default",
       "description": "Extension de la collection SharkPool.",
@@ -600,6 +780,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Camera.js",
       "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "turbowarp:XeroName/Deltatime",
+      "name": "Deltatime",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "XeroName",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/XeroName/Deltatime.js",
+      "url": "https://turbowarp.org"
     },
     {
       "id": "penguinmod:gaimerI17/DeviceMotion.js",
@@ -626,6 +818,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:vercte/dictionaries",
+      "name": "dictionaries",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "vercte",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/vercte/dictionaries.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "penguinmod:NotHouse/DiscordAuth.js",
       "name": "Discord Auth",
       "description": "Login with discord to your projects. Identify users by ID and username in a secure and easy way!",
@@ -636,6 +840,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/NotHouse/DiscordAuth.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "sharkpool:extension-code/Display-Text.js",
+      "name": "Display Text (Deprecated)",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Display-Text.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
       "id": "sharkpool:extension-code/Display-Text-V2.js",
@@ -698,6 +914,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:encoding",
+      "name": "encoding",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "TurboWarp",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/encoding.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "turbowarp:CST1229/extendableblocks",
       "name": "extendableblocks",
       "description": "Extension de la galerie TurboWarp.",
@@ -746,6 +974,30 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:lab/face-sensing",
+      "name": "face sensing",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "lab",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/lab/face-sensing.js",
+      "url": "https://turbowarp.org"
+    },
+    {
+      "id": "sharkpool:extension-code/Fetch-Progress.js",
+      "name": "Fetch+",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Fetch-Progress.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "penguinmod:Codefoxy/cfupload.js",
       "name": "File Upload",
       "description": "Upload files to the Network, can also used with Files extension.",
@@ -769,6 +1021,31 @@
         "files"
       ],
       "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/files.js",
+      "url": "https://turbowarp.org"
+    },
+    {
+      "id": "sharkpool:extension-code/Files-Expanded.js",
+      "name": "filesExpanded_storedFiles",
+      "description": "[formats] is replaced with a comma-separated list of file types eg: .txt, .mp3, .png or the word any",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "files",
+        "data"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Files-Expanded.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "turbowarp:SharkPool/Font-Manager",
+      "name": "Font Manager",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "SharkPool",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/SharkPool/Font-Manager.js",
       "url": "https://turbowarp.org"
     },
     {
@@ -796,6 +1073,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:DogeisCut/FormatNumbers",
+      "name": "FormatNumbers",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "DogeisCut",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/DogeisCut/FormatNumbers.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "penguinmod:WAYLIVES/FreeServers.js",
       "name": "Free Servers",
       "description": "Here you can find a free server for your projects. And also check whether it is working now or not.\\n\\nЗдесь вы можете найти бесплатный сервер для своих проектов. А также проверить, работает он сейчас или нет.",
@@ -817,6 +1106,30 @@
         "game"
       ],
       "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Gamepad-Expanded.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "turbowarp:SamuelLouf/Geolocation",
+      "name": "geolocation",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "SamuelLouf",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/SamuelLouf/Geolocation.js",
+      "url": "https://turbowarp.org"
+    },
+    {
+      "id": "sharkpool:extension-code/Geolocation.js",
+      "name": "Geolocation",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Geolocation.js",
       "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
@@ -858,6 +1171,30 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "sharkpool:extension-code/Google-Spreadsheets.js",
+      "name": "Google Spreadsheets",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Google-Spreadsheets.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "turbowarp:NOname-awa/graphics2d",
+      "name": "graphics2d",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "NOname-awa",
+      "source": "TurboWarp",
+      "tags": [
+        "graphics"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/NOname-awa/graphics2d.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "turbowarp:Clay/htmlEncode",
       "name": "htmlEncode",
       "description": "Extension de la galerie TurboWarp.",
@@ -880,6 +1217,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/godslayerakp/http.js",
       "url": "https://turbowarp.org"
+    },
+    {
+      "id": "sharkpool:extension-code/Hyper-Sense.js",
+      "name": "Hyper Sense",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Hyper-Sense.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
       "id": "sharkpool:extension-code/Hyper-Sense-V2.js",
@@ -906,6 +1255,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "sharkpool:extension-code/Image-Editor.js",
+      "name": "Image Editor",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Image-Editor.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "sharkpool:extension-code/Image-Effects.js",
       "name": "Image-Effects",
       "description": "Extension de la collection SharkPool.",
@@ -930,6 +1291,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:itchio",
+      "name": "itch.io",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "TurboWarp",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/itchio.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "penguinmod:Div/divIterators.js",
       "name": "Iterators",
       "description": "Transform and iterate over different types of collections and more.",
@@ -940,6 +1313,30 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/Div/divIterators.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "turbowarp:Skyhigh173/json",
+      "name": "JSON",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "Skyhigh173",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/Skyhigh173/json.js",
+      "url": "https://turbowarp.org"
+    },
+    {
+      "id": "sharkpool:extension-code/KeysPlusV2.js",
+      "name": "Keys+ V2",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/KeysPlusV2.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
       "id": "turbowarp:CubesterYT/KeySimulation",
@@ -1002,6 +1399,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:Lily/ListTools",
+      "name": "ListTools",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "Lily",
+      "source": "TurboWarp",
+      "tags": [
+        "data"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/Lily/ListTools.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "turbowarp:Lily/lmsutils",
       "name": "lmsutils",
       "description": "Extension de la galerie TurboWarp.",
@@ -1011,6 +1420,18 @@
         "other"
       ],
       "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/Lily/lmsutils.js",
+      "url": "https://turbowarp.org"
+    },
+    {
+      "id": "turbowarp:veggiecan/LongmanDictionary",
+      "name": "LongmanDictionary",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "veggiecan",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/veggiecan/LongmanDictionary.js",
       "url": "https://turbowarp.org"
     },
     {
@@ -1050,6 +1471,18 @@
       "url": "https://turbowarp.org"
     },
     {
+      "id": "turbowarp:true-fantom/math",
+      "name": "math",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "true-fantom",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/true-fantom/math.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "turbowarp:Lily/McUtils",
       "name": "McUtils",
       "description": "Extension de la galerie TurboWarp.",
@@ -1072,6 +1505,30 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/electricfuzzball_pm/MIDI.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "turbowarp:veggiecan/mobilekeyboard",
+      "name": "mobilekeyboard",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "veggiecan",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/veggiecan/mobilekeyboard.js",
+      "url": "https://turbowarp.org"
+    },
+    {
+      "id": "sharkpool:extension-code/Money-Utilities.js",
+      "name": "Money Utilities",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Money-Utilities.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
       "id": "sharkpool:extension-code/Variables-Expanded.js",
@@ -1110,6 +1567,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "sharkpool:extension-code/More-Operators.js",
+      "name": "More Operators",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/More-Operators.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "penguinmod:VeryGoodScratcher42/More-Types.js",
       "name": "More Types",
       "description": "Adds more value types to PenguinMod, implementing Functions, Objects, Arrays, Sets, Maps, Symbols and Nothing.",
@@ -1121,6 +1590,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/VeryGoodScratcher42/More-Types.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "turbowarp:NexusKitten/moremotion",
+      "name": "moremotion",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "NexusKitten",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/NexusKitten/moremotion.js",
+      "url": "https://turbowarp.org"
     },
     {
       "id": "turbowarp:LukeAnimationss/MoreRandomness",
@@ -1243,6 +1724,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:cs2627883/numericalencoding",
+      "name": "numericalencoding",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "cs2627883",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/cs2627883/numericalencoding.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "penguinmod:skyhigh173/object.js",
       "name": "Object",
       "description": "Handle large JSON files at an extreme speed.",
@@ -1253,6 +1746,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/skyhigh173/object.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "sharkpool:extension-code/MIDI-Tools.js",
+      "name": "Obscuras MIDI Tools v5.0",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/MIDI-Tools.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
       "id": "penguinmod:NishiOwO/ode.js",
@@ -1317,6 +1822,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:SharkPool/Particle-Engine",
+      "name": "Particle Engine",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "SharkPool",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/SharkPool/Particle-Engine.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "sharkpool:extension-code/Particle-Tools.js",
       "name": "Particle Tools",
       "description": "Extension de la collection SharkPool.",
@@ -1362,6 +1879,18 @@
         "other"
       ],
       "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Pause-Utilities.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "sharkpool:extension-code/Pen-Papers.js",
+      "name": "Pen Papers",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "graphics"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Pen-Papers.js",
       "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
@@ -1439,6 +1968,30 @@
       "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
+      "id": "sharkpool:extension-code/Pixel-Utilities.js",
+      "name": "Pixel Utilities",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Pixel-Utilities.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "sharkpool:extension-code/Popup-Phoenix.js",
+      "name": "Popup-Phoenix",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Popup-Phoenix.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "penguinmod:LordCat0/ProjectInterfaces.js",
       "name": "Project Interfaces",
       "description": "Effortlessly create intuitive graphical user interfaces in your projects.",
@@ -1449,6 +2002,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/LordCat0/ProjectInterfaces.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "sharkpool:extension-code/QR-Codes.js",
+      "name": "QR Codes",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/QR-Codes.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
       "id": "penguinmod:Gen1x/random_utils.js",
@@ -1462,6 +2027,30 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/Gen1x/random_utils.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "sharkpool:extension-code/Recording.js",
+      "name": "Recording",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Recording.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "sharkpool:extension-code/Recording-V2.js",
+      "name": "Recording-V2",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Recording-V2.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
       "id": "turbowarp:true-fantom/regexp",
@@ -1486,6 +2075,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/DogeisCut/dogeiscutRegularExpressions.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "sharkpool:extension-code/Renderer-Control.js",
+      "name": "Renderer-Control",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Renderer-Control.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
       "id": "turbowarp:shreder95ua/resolution",
@@ -1548,6 +2149,18 @@
       "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
+      "id": "sharkpool:extension-code/Scenes.js",
+      "name": "Scenes",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Scenes.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "penguinmod:0znzw/ScopeVars2.js",
       "name": "Scope Variables",
       "description": "Manage your variables in a block-like structure.",
@@ -1560,6 +2173,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "sharkpool:extension-code/Scratch-Utilities.js",
+      "name": "Scratch Utilities",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Scratch-Utilities.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "penguinmod:pooiod/Scratchblocks.js",
       "name": "Scratchblocks",
       "description": "Generate blocks in the Scratch3, or Scratch2 format.",
@@ -1570,6 +2195,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/pooiod/Scratchblocks.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "sharkpool:extension-code/Script-Management.js",
+      "name": "Script Management",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Script-Management.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
       "id": "sharkpool:extension-code/Script-Control.js",
@@ -1644,6 +2281,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:NexusKitten/sgrab",
+      "name": "sgrab",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "NexusKitten",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/NexusKitten/sgrab.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "sharkpool:extension-code/Sharktilities.js",
       "name": "Sharktilities",
       "description": "Extension de la collection SharkPool.",
@@ -1680,6 +2329,18 @@
       "url": "https://turbowarp.org"
     },
     {
+      "id": "turbowarp:TheShovel/ShovelUtils",
+      "name": "ShovelUtils",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "TheShovel",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/TheShovel/ShovelUtils.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "turbowarp:Xeltalliv/simple3D",
       "name": "Simple3D Layer",
       "description": "Extension de la galerie TurboWarp.",
@@ -1704,6 +2365,18 @@
       "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
+      "id": "turbowarp:Lily/Skins",
+      "name": "Skins",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "Lily",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/Lily/Skins.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "penguinmod:electricfuzzball_pm/firealarm.js",
       "name": "Smoke Detector",
       "description": "Plays a beep every 30 seconds.",
@@ -1714,6 +2387,43 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/electricfuzzball_pm/firealarm.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "sharkpool:extension-code/Sound-Waves.js",
+      "name": "Sound-Waves",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "audio"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Sound-Waves.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "sharkpool:extension-code/SoundCloud-API.js",
+      "name": "SoundCloud API",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "audio",
+        "network"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/SoundCloud-API.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "turbowarp:Lily/SoundExpanded",
+      "name": "SoundExpanded",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "Lily",
+      "source": "TurboWarp",
+      "tags": [
+        "audio"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/Lily/SoundExpanded.js",
+      "url": "https://turbowarp.org"
     },
     {
       "id": "sharkpool:extension-code/Sprite-Panel.js",
@@ -1737,6 +2447,30 @@
         "other"
       ],
       "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Speech-Bubbles.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "sharkpool:extension-code/Spotify.js",
+      "name": "Spotify",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Spotify.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "sharkpool:extension-code/Sprite-Effects.js",
+      "name": "Sprite Effects (Deprecated)",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "game"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Sprite-Effects.js",
       "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
@@ -1825,6 +2559,18 @@
       "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
+      "id": "sharkpool:extension-code/Better-Input.js",
+      "name": "Submit",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Better-Input.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "sharkpool:extension-code/SVG-Spritesheets.js",
       "name": "SVG Spritesheets",
       "description": "Extension de la collection SharkPool.",
@@ -1846,6 +2592,18 @@
         "other"
       ],
       "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/JSON-Array.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "sharkpool:extension-code/Temporary-Variables.js",
+      "name": "Temporary Variables",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "data"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Temporary-Variables.js",
       "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
@@ -1885,6 +2643,18 @@
       "url": "https://turbowarp.org"
     },
     {
+      "id": "sharkpool:extension-code/Text-to-Speech.js",
+      "name": "Text to Speech",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Text-to-Speech.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "sharkpool:extension-code/Text-to-Speech-V2.js",
       "name": "Text to Speech V2",
       "description": "Extension de la collection SharkPool.",
@@ -1910,6 +2680,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "sharkpool:extension-code/Tile-Grids.js",
+      "name": "Tile Grids",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Tile-Grids.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
       "id": "turbowarp:-SIPC-/time",
       "name": "time",
       "description": "Extension de la galerie TurboWarp.",
@@ -1920,6 +2702,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/-SIPC-/time.js",
       "url": "https://turbowarp.org"
+    },
+    {
+      "id": "sharkpool:extension-code/Time-Calculation.js",
+      "name": "Time Calculation",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Time-Calculation.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
     },
     {
       "id": "sharkpool:extension-code/Timezones.js",
@@ -1970,6 +2764,30 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "sharkpool:extension-code/Tune-Shark.js",
+      "name": "Tune Shark (Legacy)",
+      "description": "Extension de la collection SharkPool.",
+      "creator": "SharkPool / communauté",
+      "source": "SharkPool",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/SharkPool-SP/SharkPools-Extensions/main/extension-code/Tune-Shark.js",
+      "url": "https://github.com/SharkPool-SP/SharkPools-Extensions"
+    },
+    {
+      "id": "turbowarp:SharkPool/Tune-Shark-V3",
+      "name": "Tune Shark V3",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "SharkPool",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/SharkPool/Tune-Shark-V3.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "sharkpool:extension-code/Tune-Shark-V3.js",
       "name": "Tune-Shark-V3",
       "description": "Extension de la collection SharkPool.",
@@ -2018,6 +2836,18 @@
       "url": "https://penguinmod.com"
     },
     {
+      "id": "turbowarp:Lily/Video",
+      "name": "tw-extensions-lily-videos-container",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "Lily",
+      "source": "TurboWarp",
+      "tags": [
+        "extension"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/Lily/Video.js",
+      "url": "https://turbowarp.org"
+    },
+    {
       "id": "turbowarp:JeremyGamer13/tween",
       "name": "tween",
       "description": "Extension de la galerie TurboWarp.",
@@ -2041,6 +2871,18 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/bop_tw/Twitch.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "turbowarp:obviousAlexC/newgroundsIO",
+      "name": "unknown",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "obviousAlexC",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/obviousAlexC/newgroundsIO.js",
+      "url": "https://turbowarp.org"
     },
     {
       "id": "penguinmod:Anonymous_cat1/updateFile.js",
@@ -2174,6 +3016,30 @@
       ],
       "codeUrl": "https://raw.githubusercontent.com/PenguinMod/PenguinMod-ExtensionsGallery/main/static/MikeDev101/webrtc.js",
       "url": "https://penguinmod.com"
+    },
+    {
+      "id": "turbowarp:godslayerakp/ws",
+      "name": "WebSocket",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "godslayerakp",
+      "source": "TurboWarp",
+      "tags": [
+        "network"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/godslayerakp/ws.js",
+      "url": "https://turbowarp.org"
+    },
+    {
+      "id": "turbowarp:SamuelLouf/Wikipedia",
+      "name": "Wikipedia",
+      "description": "Extension de la galerie TurboWarp.",
+      "creator": "SamuelLouf",
+      "source": "TurboWarp",
+      "tags": [
+        "other"
+      ],
+      "codeUrl": "https://raw.githubusercontent.com/TurboWarp/extensions/master/extensions/SamuelLouf/Wikipedia.js",
+      "url": "https://turbowarp.org"
     },
     {
       "id": "turbowarp:CubesterYT/WindowControls",
